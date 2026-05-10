@@ -1,0 +1,12 @@
+*{
+    background-color: rgb(232, 238, 244);
+}
+
+.todo{
+    text-align: center;
+}
+
+.form{
+    display: flex;
+    justify-content: center;
+}
